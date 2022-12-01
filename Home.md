@@ -1,1 +1,2 @@
-Welcome to the tech-track-22-23-2 wiki!
+# Welkom!
+![gifje](https://camo.githubusercontent.com/f1e03c5b603ef2aabdaada20d352523c3c3cd64559d8516e6e1c0d3751d96b41/68747470733a2f2f692e696d6775722e636f6d2f72774e717174372e676966)
