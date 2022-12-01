@@ -7,6 +7,10 @@
 * [Hoorcollege Wimer](https://github.com/daniquemois/tech-track-22-23-2/wiki/Hoorcollege-Wimer-Hazenberg)
 * [Hoorcollege Roos](https://github.com/daniquemois/tech-track-22-23-2/wiki/Hoorcollege-Roos-Verkade)
 
+## Research
+* [Three.js]
+* [Netlify deploy]
+
 ## Meta 
 * [Progress]
 * [Resources]
