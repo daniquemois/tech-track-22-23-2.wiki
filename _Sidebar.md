@@ -9,7 +9,7 @@
 
 ## Research
 * [Three.js](https://github.com/daniquemois/tech-track-22-23-2/wiki/Three.js)
-* [Netlify deploy]
+* [Netlify deploy](https://github.com/daniquemois/tech-track-22-23-2/wiki/Netlify-deploy)
 
 ## Meta 
 * [Progress]
