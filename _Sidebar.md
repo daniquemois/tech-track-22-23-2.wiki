@@ -12,6 +12,4 @@
 * [Netlify deploy](https://github.com/daniquemois/tech-track-22-23-2/wiki/Netlify-deploy)
 
 ## Meta 
-* [Progress]
-* [Resources]
 * [Modellen](https://github.com/daniquemois/tech-track-22-23-2/wiki/Models)
